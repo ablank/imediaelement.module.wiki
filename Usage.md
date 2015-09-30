@@ -1,4 +1,4 @@
 #Usage
 
-You will need a link or file to associate with the iMediaElement display
+You will need a content type with a `link` or `file` field that will be associated with iMediaElement display.
 
